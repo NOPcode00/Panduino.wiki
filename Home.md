@@ -1,0 +1,6 @@
+## Notes to assist assembling of the board.
+ - solder the 3.3v SMT regulator on the back first
+ - be sure to mount the screws and hex standoffs before soldering the FT232RL down
+ - the mounting headers are used to keep the FT232RL in place so that it won't get pulled out out from the 90 degree header (they are electrically isolated from the main PCB)
+when disconnecting the USB cable
+ - all four pins of the mounting headers should be soldered to the board but only one pin need be soldered to the FT232RL
