@@ -1,6 +1,6 @@
 ## Notes to assist assembling of the board.
  - solder the 3.3v SMT regulator on the back first
- - a small blob of solder on the board is a good way to start
+ - a small blob of solder on the tab is a good way to start
 ![](https://github.com/NOPcode00/Panduino/blob/master/Photos/Solder_dot.JPG)
 
  - be sure to mount the screws and hex standoffs before soldering the FT232RL down
