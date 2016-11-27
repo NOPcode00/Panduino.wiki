@@ -2,7 +2,7 @@
  - solder the 3.3v SMT regulator U1 on the back side of the PCB first
  - a small blob of solder on the tab is a good way to start
 ![](https://github.com/NOPcode00/Panduino/blob/master/Photos/Solder_dot.JPG)
- - apply heat to the tab to tack the regulator in place
+ - position the regulator chip on the pads and apply heat to the tab to tack it in place
 ![](https://github.com/NOPcode00/Panduino/blob/master/Photos/Regulator_Tacked.JPG)
  - be sure to mount the screws and hex standoffs before soldering the FT232RL down
  - the mounting headers are used to keep the FT232RL in place so that it won't get pulled out out from the 90 degree header (they are electrically isolated from the main PCB)
