@@ -8,6 +8,7 @@
 
  - be sure to mount the screws and hex standoffs before soldering the FT232RL down
 ![](https://github.com/NOPcode00/Panduino/blob/master/Photos/Underside_1.JPG)
+
  - the mounting headers are used to keep the FT232RL in place so that it won't get pulled out out from the 90 degree header (they are electrically isolated from the main PCB)
 when disconnecting the USB cable
 
