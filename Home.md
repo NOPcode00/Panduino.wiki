@@ -1,5 +1,5 @@
 ## Notes to assist assembling of the board.
- - solder the 3.3v SMT regulator on the back first
+ - solder the 3.3v SMT regulator U1 on the back side of the PCB first
  - a small blob of solder on the tab is a good way to start
 ![](https://github.com/NOPcode00/Panduino/blob/master/Photos/Solder_dot.JPG)
  - apply heat to the tab to tack the regulator in place
